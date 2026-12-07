@@ -8,7 +8,7 @@ Training, performance tracking, route planning, race discovery, and communities 
 - [Performance Tracking](#performance-tracking)
 - [Route Planning](#route-planning)
 - [Race Discovery and Registration](#race-discovery-and-registration)
-- [Conditions, Nutrition, and Gear](#conditions-nutrition-and-gear)
+- [Nutrition and Gear](#nutrition-and-gear)
 - [Motivation and Community](#motivation-and-community)
 
 ## Training and Planning
@@ -23,18 +23,27 @@ Training, performance tracking, route planning, race discovery, and communities 
 - [VDOT O2 Running Calculator](https://vdoto2.com/calculator/) - Training pace and race-performance calculator based on VDOT.
 - [McMillan Running Calculator](https://www.mcmillanrunning.com/) - Training pace and race-time calculator.
 - [Pace Playground](https://www.defy.org/hacks/paceplayground/) - Interactive pace calculator for training and race strategy.
+- [Hal Higdon Training Programs](https://www.halhigdon.com/training/) - Free training schedules from 5K to marathon, with beginner, intermediate, and advanced options.
+- [Final Surge](https://www.finalsurge.com/) - Training calendar, structured workouts, and coach communication, with a free athlete account.
+- [Galloway Run Walk Run](https://www.jeffgalloway.com/training/run-walk/) - Free guide to structuring runs with planned walking intervals.
 
 ## Performance Tracking
 
 - [Garmin Connect](https://connect.garmin.com/) - Run analysis, progress tracking, and challenges for Garmin devices.
 - [Strava](https://www.strava.com/) - Run tracking, performance analysis, route planning, and athlete clubs.
 - [MapMyRun](https://www.mapmyrun.com/) - Run tracking, performance analysis, goals, and route discovery.
+- [Runalyze](https://runalyze.com/) - Training analysis with estimated VO2max, race predictions, and training-load trends, with a free account option.
+- [Smashrun](https://smashrun.com/) - Free running dashboards with activity imports, training-history charts, and achievement badges.
+- [RunningAHEAD](https://www.runningahead.com/) - Free training log with custom charts, shoe mileage, and route mapping.
 
 ## Route Planning
 
 - [Plotaroute](https://www.plotaroute.com/) - Route planning, sharing, and discovery with detailed mapping tools.
 - [Komoot](https://www.komoot.com/) - Route planning with turn-by-turn navigation and terrain analysis.
 - [On The Go Map](https://onthegomap.com/) - Simple route mapping and distance calculation.
+- [Footpath](https://footpathapp.com/) - Route drawing with distance and elevation measurements; offline maps and navigation require a paid plan.
+- [OpenRunner](https://www.openrunner.com/en) - Running and trail-route creation and discovery with elevation profiles and community routes.
+- [Great Runs](https://greatruns.com/) - Curated running routes and destination guides with maps, distances, and local context.
 
 ## Race Discovery and Registration
 
@@ -43,12 +52,14 @@ Training, performance tracking, route planning, race discovery, and communities 
 - [World's Marathons](https://worldsmarathons.com/) - International marathon and running-event discovery and registration.
 - [Running in the USA](https://www.runningintheusa.com/) - Directory of running races and events across the United States.
 - [Find a Race](https://findarace.com/) - UK and international running, triathlon, and obstacle-race discovery.
+- [Ahotu](https://www.ahotu.com/) - Worldwide road and trail-race calendar with filters for distance, location, and date.
+- [UltraSignup](https://ultrasignup.com/) - Trail and ultramarathon race discovery, registration, results, and runner rankings.
 
-## Conditions, Nutrition, and Gear
+## Nutrition and Gear
 
-- [AccuWeather Running Forecast](https://www.accuweather.com/en/us/national/running-weather) - Running forecasts for planning around local weather.
 - [MyFitnessPal](https://www.myfitnesspal.com/) - Nutrition, hydration, and calorie tracking.
 - [RunRepeat](https://runrepeat.com/) - Independent reviews and comparisons of running shoes and gear.
+- [Cronometer](https://cronometer.com/) - Food diary with calorie, macronutrient, and micronutrient tracking, with a free basic tier.
 
 ## Motivation and Community
 

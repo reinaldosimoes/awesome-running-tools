@@ -43,7 +43,7 @@ Please use this format when adding a new tool:
 **Example:**
 
 ```markdown
-- [AccuWeather Running Forecast](https://www.accuweather.com/en/us/national/running-weather) - Running forecasts for planning around local weather.
+- [Hal Higdon Training Programs](https://www.halhigdon.com/training/) - Free training schedules from 5K to marathon, with beginner, intermediate, and advanced options.
 ```
 
 **Checklist:**
@@ -80,7 +80,7 @@ Add your tool to the most appropriate section:
 - **Performance Tracking**: Activity analysis, progress monitoring, and training history
 - **Route Planning**: Mapping, route discovery, navigation, and terrain analysis
 - **Race Discovery and Registration**: Race directories, registration, and event planning
-- **Conditions, Nutrition, and Gear**: Weather, fueling, hydration, shoe, and equipment tools
+- **Nutrition and Gear**: Fueling, hydration, shoe, and equipment tools
 - **Motivation and Community**: Running groups, challenges, games, and social communities
 
 ---
