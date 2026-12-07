@@ -78,7 +78,7 @@ Add your tool to the most appropriate section:
 
 - **Training and Planning**: Training plans, coaching, pace calculators, and structured workouts
 - **Performance Tracking**: Activity analysis, progress monitoring, and training history
-- **Route Planning**: Mapping, route discovery, navigation, and terrain analysis
+- **Routes and Conditions**: Mapping, route discovery, navigation, terrain analysis, and running forecasts
 - **Race Discovery and Registration**: Race directories, registration, and event planning
 - **Nutrition and Gear**: Fueling, hydration, shoe, and equipment tools
 - **Motivation and Community**: Running groups, challenges, games, and social communities

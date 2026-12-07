@@ -1,12 +1,12 @@
 # Awesome Running Tools [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 
-Training, performance tracking, route planning, race discovery, and communities for recreational and competitive distance running.
+Training, performance tracking, route planning, running conditions, race discovery, and communities for recreational and competitive distance running.
 
 ## Contents
 
 - [Training and Planning](#training-and-planning)
 - [Performance Tracking](#performance-tracking)
-- [Route Planning](#route-planning)
+- [Routes and Conditions](#routes-and-conditions)
 - [Race Discovery and Registration](#race-discovery-and-registration)
 - [Nutrition and Gear](#nutrition-and-gear)
 - [Motivation and Community](#motivation-and-community)
@@ -36,7 +36,7 @@ Training, performance tracking, route planning, race discovery, and communities 
 - [Smashrun](https://smashrun.com/) - Free running dashboards with activity imports, training-history charts, and achievement badges.
 - [RunningAHEAD](https://www.runningahead.com/) - Free training log with custom charts, shoe mileage, and route mapping.
 
-## Route Planning
+## Routes and Conditions
 
 - [Plotaroute](https://www.plotaroute.com/) - Route planning, sharing, and discovery with detailed mapping tools.
 - [Komoot](https://www.komoot.com/) - Route planning with turn-by-turn navigation and terrain analysis.
@@ -44,6 +44,7 @@ Training, performance tracking, route planning, race discovery, and communities 
 - [Footpath](https://footpathapp.com/) - Route drawing with distance and elevation measurements; offline maps and navigation require a paid plan.
 - [OpenRunner](https://www.openrunner.com/en) - Running and trail-route creation and discovery with elevation profiles and community routes.
 - [Great Runs](https://greatruns.com/) - Curated running routes and destination guides with maps, distances, and local context.
+- [WeatherToRun](https://www.weathertorun.app/) - Hourly running scores, suggested run times, and clothing guidance based on local weather.
 
 ## Race Discovery and Registration
 
