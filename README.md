@@ -36,6 +36,8 @@ Training, performance tracking, route planning, running conditions, race discove
 - [Smashrun](https://smashrun.com/) - Free running dashboards with activity imports, training-history charts, and achievement badges.
 - [RunningAHEAD](https://www.runningahead.com/) - Free training log with custom charts, shoe mileage, and route mapping.
 
+- [Gymfuse](https://gymfuse.app/) - Desktop app that auto-syncs treadmill, bike, and rower data via Bluetooth/ANT+ to Strava, Garmin Connect, and Apple Health. macOS and Windows.
+
 ## Routes and Conditions
 
 - [Plotaroute](https://www.plotaroute.com/) - Route planning, sharing, and discovery with detailed mapping tools.
