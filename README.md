@@ -36,7 +36,7 @@ Training, performance tracking, route planning, running conditions, race discove
 - [Smashrun](https://smashrun.com/) - Free running dashboards with activity imports, training-history charts, and achievement badges.
 - [RunningAHEAD](https://www.runningahead.com/) - Free training log with custom charts, shoe mileage, and route mapping.
 
-- [Gymfuse](https://gymfuse.app/) - Sync gym equipment (treadmill, rowing machine, stationary bike) workouts directly to Strava, Garmin Connect, Zwift, and Apple Health. No manual file exports.
+- [Gymfuse](https://gymfuse.app/) - Desktop app that auto-syncs treadmill, bike, and rower data via Bluetooth/ANT+ to Strava, Garmin Connect, and Apple Health. macOS and Windows.
 
 ## Routes and Conditions
 
