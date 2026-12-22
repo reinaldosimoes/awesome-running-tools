@@ -36,6 +36,8 @@ Training, performance tracking, route planning, running conditions, race discove
 - [Smashrun](https://smashrun.com/) - Free running dashboards with activity imports, training-history charts, and achievement badges.
 - [RunningAHEAD](https://www.runningahead.com/) - Free training log with custom charts, shoe mileage, and route mapping.
 
+- [Runlog](https://github.com/zxzrun/runlog) - Single-file, offline-capable training log that imports Garmin CSV/TCX files and computes CTL/ATL/TSB, ACWR and VDOT in the browser, with no account or server.
+
 ## Routes and Conditions
 
 - [Plotaroute](https://www.plotaroute.com/) - Route planning, sharing, and discovery with detailed mapping tools.
