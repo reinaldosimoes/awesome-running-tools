@@ -26,6 +26,7 @@ Training, performance tracking, route planning, running conditions, race discove
 - [Hal Higdon Training Programs](https://www.halhigdon.com/training/) - Free training schedules from 5K to marathon, with beginner, intermediate, and advanced options.
 - [Final Surge](https://www.finalsurge.com/) - Training calendar, structured workouts, and coach communication, with a free athlete account.
 - [Galloway Run Walk Run](https://www.jeffgalloway.com/training/run-walk/) - Free guide to structuring runs with planned walking intervals.
+- [Interval Timer](https://z-ax.com/boxingtimer/30-seconds-interval-timer/) - Free browser interval timer with adjustable rounds, work and rest durations and beeps, for run-walk or sprint repeats.
 
 ## Performance Tracking
 
